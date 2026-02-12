@@ -1,0 +1,60 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "698e3ce4366498d66c4f2178",
+  "description": "Conducts deep web research on the topic, gathering product specifications, user reviews, ratings, and expert recommendations with reasoning",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "topic": "string",
+      "summary": "string",
+      "products": [
+        {
+          "name": "string",
+          "specifications": "string",
+          "user_reviews": "string",
+          "rating": "string",
+          "expert_opinions": "string",
+          "pros": [
+            "string"
+          ],
+          "cons": [
+            "string"
+          ],
+          "recommended_for": "string"
+        }
+      ],
+      "sources": [
+        "string"
+      ],
+      "reasoning": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "topic": "The research topic",
+      "summary": "Executive summary of findings",
+      "products": [
+        {
+          "name": "Product name",
+          "specifications": "Key specs and features",
+          "user_reviews": "Summary of user feedback",
+          "rating": "Average rating and review count",
+          "expert_opinions": "Professional reviews and expert recommendations",
+          "pros": [
+            "sample string"
+          ],
+          "cons": [
+            "sample string"
+          ],
+          "recommended_for": "Ideal use cases and target users"
+        }
+      ],
+      "sources": [
+        "sample string"
+      ],
+      "reasoning": "Analytical reasoning and methodology"
+    }
+  }
+}

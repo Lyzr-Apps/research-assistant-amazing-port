@@ -1,0 +1,56 @@
+{
+  "agent_name": "Price Comparison Agent",
+  "agent_id": "698e3cf6a7eb0a142757a319",
+  "description": "Searches multiple retailers to compile pricing data, availability status, deals, and purchase links for identified products",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "search_query": "string",
+      "comparison_summary": "string",
+      "products": [
+        {
+          "product_name": "string",
+          "retailers": [
+            {
+              "retailer_name": "string",
+              "price": "string",
+              "availability": "string",
+              "deal": "string",
+              "purchase_link": "string",
+              "shipping_info": "string"
+            }
+          ],
+          "best_deal": "string",
+          "price_range": "string"
+        }
+      ],
+      "recommendations": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "search_query": "What was searched for",
+      "comparison_summary": "Overview of pricing landscape",
+      "products": [
+        {
+          "product_name": "Product name",
+          "retailers": [
+            {
+              "retailer_name": "Retailer name",
+              "price": "Current price",
+              "availability": "Stock status",
+              "deal": "Any current promotions or N/A",
+              "purchase_link": "URL to product page",
+              "shipping_info": "Shipping cost and delivery time"
+            }
+          ],
+          "best_deal": "Which retailer offers best overall value and why",
+          "price_range": "Lowest to highest price"
+        }
+      ],
+      "recommendations": "Overall purchasing recommendations and timing advice"
+    }
+  }
+}

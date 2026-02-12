@@ -1,0 +1,44 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "698e3d0696952cb9b1ff52dd",
+  "description": "Synthesizes all research and pricing data into a structured PDF report with comparison tables, charts, and actionable recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "report_title": "string",
+      "executive_summary": "string",
+      "sections": [
+        {
+          "section_title": "string",
+          "content": "string"
+        }
+      ],
+      "recommendations": "string",
+      "file_generated": "boolean"
+    }
+  },
+  "example_response": {
+    "result": {
+      "report_title": "Title of the generated report",
+      "executive_summary": "Key findings summary",
+      "sections": [
+        {
+          "section_title": "Section heading",
+          "content": "Section content"
+        }
+      ],
+      "recommendations": "Final actionable recommendations",
+      "file_generated": false
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

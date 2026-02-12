@@ -1,0 +1,38 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "698e3d1b96952cb9b1ff52de",
+  "description": "Orchestrates the research workflow, delegates tasks to specialized sub-agents, and aggregates all findings into a cohesive research package for report generation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "research_topic": "string",
+      "workflow_status": "string",
+      "research_findings": {},
+      "pricing_data": {},
+      "report_info": {},
+      "summary": "string",
+      "next_steps": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "research_topic": "The topic being researched",
+      "workflow_status": "Coordination status",
+      "research_findings": {},
+      "pricing_data": {},
+      "report_info": {},
+      "summary": "Executive summary of complete research package",
+      "next_steps": "Recommended actions for the user"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
